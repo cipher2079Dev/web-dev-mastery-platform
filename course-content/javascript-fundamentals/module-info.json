@@ -1,0 +1,51 @@
+{
+  "module": "JavaScript Fundamentals",
+  "description": "This module covers the essential concepts of JavaScript, including syntax, DOM manipulation, and asynchronous programming. It is designed to provide a solid foundation for building interactive web applications.",
+  "lessons": [
+    {
+      "title": "JavaScript Basics",
+      "duration": "2 hours",
+      "content": "Introduction to JavaScript syntax, variables, data types, and functions.",
+      "exercises": [
+        {
+          "title": "Variables and Functions",
+          "description": "Create a simple script that demonstrates variable declaration and function usage.",
+          "difficulty": "Beginner"
+        }
+      ],
+      "quiz": "quiz.json"
+    },
+    {
+      "title": "DOM Manipulation",
+      "duration": "2.5 hours",
+      "content": "Learn how to manipulate the Document Object Model (DOM) using JavaScript.",
+      "exercises": [
+        {
+          "title": "Interactive Elements",
+          "description": "Build a simple interactive webpage that changes content based on user input.",
+          "difficulty": "Intermediate"
+        }
+      ],
+      "quiz": "quiz.json"
+    },
+    {
+      "title": "Asynchronous JavaScript",
+      "duration": "3 hours",
+      "content": "Understand asynchronous programming concepts, including callbacks, promises, and async/await.",
+      "exercises": [
+        {
+          "title": "Fetch Data",
+          "description": "Create a script that fetches data from an API and displays it on the webpage.",
+          "difficulty": "Advanced"
+        }
+      ],
+      "quiz": "quiz.json"
+    }
+  ],
+  "project": {
+    "title": "JavaScript Project",
+    "description": "Develop a small web application that utilizes the concepts learned in this module.",
+    "requirements": "The application should include DOM manipulation, asynchronous data fetching, and user interaction.",
+    "rubric": "rubric.json"
+  }
+}

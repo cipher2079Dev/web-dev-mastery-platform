@@ -1,0 +1,59 @@
+{
+  "quiz": {
+    "title": "DOM Manipulation Quiz",
+    "description": "Test your knowledge on DOM manipulation concepts and techniques.",
+    "questions": [
+      {
+        "question": "What does DOM stand for?",
+        "options": [
+          "Document Object Model",
+          "Data Object Model",
+          "Document Online Model",
+          "Data Online Model"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which method is used to select an element by its ID?",
+        "options": [
+          "getElementById()",
+          "querySelector()",
+          "getElementsByClassName()",
+          "querySelectorAll()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "How do you create a new element in the DOM?",
+        "options": [
+          "document.createElement()",
+          "document.newElement()",
+          "document.addElement()",
+          "document.insertElement()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which property is used to change the text content of an element?",
+        "options": [
+          "innerHTML",
+          "textContent",
+          "innerText",
+          "contentText"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What method would you use to remove an element from the DOM?",
+        "options": [
+          "removeElement()",
+          "deleteElement()",
+          "remove()",
+          "detach()"
+        ],
+        "correctAnswer": 2
+      }
+    ],
+    "passingScore": 3
+  }
+}

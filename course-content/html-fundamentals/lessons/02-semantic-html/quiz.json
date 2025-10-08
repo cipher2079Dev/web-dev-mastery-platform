@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Semantic HTML Quiz",
+    "description": "Test your knowledge on semantic HTML elements and their usage.",
+    "questions": [
+      {
+        "question": "What is the purpose of semantic HTML?",
+        "options": [
+          "To make the website look good",
+          "To improve accessibility and SEO",
+          "To reduce the file size",
+          "To increase loading speed"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Which of the following elements is considered semantic?",
+        "options": [
+          "<div>",
+          "<span>",
+          "<article>",
+          "<b>"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "What does the <header> element represent?",
+        "options": [
+          "The main content of the page",
+          "The navigation links",
+          "The introductory content or navigational links",
+          "The footer of the page"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "Which element is used to define a navigation section?",
+        "options": [
+          "<nav>",
+          "<navigation>",
+          "<menu>",
+          "<link>"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "What is the correct use of the <footer> element?",
+        "options": [
+          "To contain the main content of the page",
+          "To define the footer for a section or page",
+          "To create a sidebar",
+          "To include images"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  }
+}

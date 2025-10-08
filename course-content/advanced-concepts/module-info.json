@@ -1,0 +1,52 @@
+{
+  "module": "Advanced Concepts",
+  "description": "This module covers advanced topics in web development, focusing on performance optimization, modern frameworks, and deployment tools.",
+  "lessons": [
+    {
+      "title": "Performance Optimization",
+      "lesson_file": "01-performance-optimization/lesson.md",
+      "video_script_file": "01-performance-optimization/video-script.md",
+      "exercises": {
+        "folder": "01-performance-optimization/exercises/optimization-challenge",
+        "instructions_file": "01-performance-optimization/exercises/optimization-challenge/instructions.md"
+      },
+      "quiz_file": "01-performance-optimization/quiz.json"
+    },
+    {
+      "title": "Modern Frameworks",
+      "lesson_file": "02-modern-frameworks/lesson.md",
+      "video_script_file": "02-modern-frameworks/video-script.md",
+      "exercises": {
+        "folder": "02-modern-frameworks/exercises/component-architecture",
+        "instructions_file": "02-modern-frameworks/exercises/component-architecture/instructions.md"
+      },
+      "quiz_file": "02-modern-frameworks/quiz.json"
+    },
+    {
+      "title": "Deployment Tools",
+      "lesson_file": "03-deployment-tools/lesson.md",
+      "video_script_file": "03-deployment-tools/video-script.md",
+      "exercises": {
+        "folder": "03-deployment-tools/exercises/deployment-challenge",
+        "instructions_file": "03-deployment-tools/exercises/deployment-challenge/instructions.md"
+      },
+      "quiz_file": "03-deployment-tools/quiz.json"
+    }
+  ],
+  "capstone_project": {
+    "brief_file": "capstone-project/project-brief.md",
+    "requirements_file": "capstone-project/requirements.md",
+    "starter_template": {
+      "index_file": "capstone-project/starter-template/index.html",
+      "styles_file": "capstone-project/starter-template/styles.css",
+      "script_file": "capstone-project/starter-template/script.js"
+    },
+    "example_solution": {
+      "index_file": "capstone-project/example-solution/index.html",
+      "styles_file": "capstone-project/example-solution/styles.css",
+      "script_file": "capstone-project/example-solution/script.js",
+      "assets_folder": "capstone-project/example-solution/assets"
+    },
+    "rubric_file": "capstone-project/rubric.json"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Deployment Tools Quiz",
+    "description": "Test your knowledge on deployment tools and best practices.",
+    "questions": [
+      {
+        "question": "What is the purpose of a deployment tool?",
+        "options": [
+          "To write code",
+          "To manage project dependencies",
+          "To automate the deployment process",
+          "To design user interfaces"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "Which of the following is a popular deployment tool?",
+        "options": [
+          "Git",
+          "Docker",
+          "Visual Studio Code",
+          "Figma"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What does CI/CD stand for?",
+        "options": [
+          "Continuous Integration/Continuous Deployment",
+          "Code Integration/Code Deployment",
+          "Continuous Improvement/Continuous Development",
+          "Code Inspection/Code Delivery"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which command is used to build a Docker image?",
+        "options": [
+          "docker run",
+          "docker build",
+          "docker create",
+          "docker deploy"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What is the main benefit of using a cloud deployment service?",
+        "options": [
+          "Increased local storage",
+          "Scalability and flexibility",
+          "Better code quality",
+          "Faster internet speed"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  }
+}

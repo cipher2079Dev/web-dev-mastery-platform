@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web-dev-mastery-platform
+  labels:
+    app: web-dev-mastery-platform
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: web-dev-mastery-platform
+  template:
+    metadata:
+      labels:
+        app: web-dev-mastery-platform
+    spec:
+      containers:
+      - name: frontend
+        image: your-dockerhub-username/web-dev-mastery-frontend:latest
+        ports:
+        - containerPort: 3000
+        env:
+        - name: REACT_APP_API_URL
+          value: "http://backend-service:5000"
+      - name: backend
+        image: your-dockerhub-username/web-dev-mastery-backend:latest
+        ports:
+        - containerPort: 5000
+        env:
+        - name: DATABASE_URL
+          value: "mongodb://mongo:27017/webdevmastery"
+      - name: mongo
+        image: mongo:latest
+        ports:
+        - containerPort: 27017
+        volumeMounts:
+        - name: mongo-data
+          mountPath: /data/db
+      volumes:
+      - name: mongo-data
+        emptyDir: {}

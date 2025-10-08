@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "HTML Basics Quiz",
+    "description": "Test your knowledge on the fundamental concepts of HTML.",
+    "questions": [
+      {
+        "question": "What does HTML stand for?",
+        "options": [
+          "Hyper Text Markup Language",
+          "High Text Markup Language",
+          "Hyperlink and Text Markup Language",
+          "None of the above"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which of the following is a semantic HTML element?",
+        "options": [
+          "<div>",
+          "<span>",
+          "<article>",
+          "<b>"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "What attribute is used to provide a unique identifier for an HTML element?",
+        "options": [
+          "class",
+          "id",
+          "name",
+          "type"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Which HTML element is used to define the title of a document?",
+        "options": [
+          "<title>",
+          "<head>",
+          "<meta>",
+          "<header>"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "What is the correct HTML element for inserting a line break?",
+        "options": [
+          "<break>",
+          "<br>",
+          "<lb>",
+          "<linebreak>"
+        ],
+        "correctAnswer": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+/* CSS Fundamentals Project Styles */
+
+/* ======================
+   GLOBAL STYLES
+   ====================== */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* ======================
+   HEADER STYLES
+   ====================== */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* ======================
+   MAIN CONTENT STYLES
+   ====================== */
+main {
+    padding: 2rem;
+}
+
+/* ======================
+   BUTTON STYLES
+   ====================== */
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* ======================
+   CARD STYLES
+   ====================== */
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    margin: 1rem 0;
+}
+
+/* ======================
+   FOOTER STYLES
+   ====================== */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

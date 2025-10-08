@@ -1,0 +1,22 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: web-dev-mastery-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  rules:
+    - host: webdevmastery.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: web-dev-mastery-service
+                port:
+                  number: 80
+  tls:
+    - hosts:
+        - webdevmastery.example.com
+      secretName: web-dev-mastery-tls-secret

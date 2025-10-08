@@ -1,0 +1,43 @@
+{
+  "rubric": {
+    "criteria": [
+      {
+        "id": "1",
+        "description": "Project Structure",
+        "points": 20,
+        "details": "The project should have a clear and organized folder structure, with separate directories for HTML, CSS, JavaScript, and assets."
+      },
+      {
+        "id": "2",
+        "description": "HTML Semantics",
+        "points": 20,
+        "details": "HTML should be well-structured using semantic elements. All elements should be used appropriately to enhance accessibility."
+      },
+      {
+        "id": "3",
+        "description": "CSS Styling",
+        "points": 20,
+        "details": "CSS should be used effectively to style the application. Responsive design principles should be applied to ensure usability on various devices."
+      },
+      {
+        "id": "4",
+        "description": "JavaScript Functionality",
+        "points": 20,
+        "details": "JavaScript should be used to add interactivity to the application. Functions should be well-defined and modular."
+      },
+      {
+        "id": "5",
+        "description": "Code Quality",
+        "points": 10,
+        "details": "Code should be clean, well-commented, and follow best practices. Variable and function names should be descriptive."
+      },
+      {
+        "id": "6",
+        "description": "Documentation",
+        "points": 10,
+        "details": "The project should include a README file with clear instructions on how to run the project, as well as explanations of the code structure."
+      }
+    ],
+    "totalPoints": 100
+  }
+}

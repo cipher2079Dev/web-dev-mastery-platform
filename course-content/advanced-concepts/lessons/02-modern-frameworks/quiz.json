@@ -1,0 +1,56 @@
+{
+  "quizTitle": "Modern Frameworks Quiz",
+  "quizDescription": "Test your knowledge on modern JavaScript frameworks and their features.",
+  "questions": [
+    {
+      "question": "Which of the following is a popular JavaScript framework for building user interfaces?",
+      "options": [
+        "Angular",
+        "Django",
+        "Ruby on Rails",
+        "Flask"
+      ],
+      "correctAnswer": "Angular"
+    },
+    {
+      "question": "What is the primary purpose of a framework in web development?",
+      "options": [
+        "To provide a set of tools and libraries for building applications",
+        "To manage databases",
+        "To handle server-side logic",
+        "To create static websites"
+      ],
+      "correctAnswer": "To provide a set of tools and libraries for building applications"
+    },
+    {
+      "question": "Which of the following frameworks is known for its virtual DOM feature?",
+      "options": [
+        "Vue.js",
+        "Express.js",
+        "Laravel",
+        "Spring"
+      ],
+      "correctAnswer": "Vue.js"
+    },
+    {
+      "question": "What does JSX stand for in the context of React?",
+      "options": [
+        "JavaScript XML",
+        "JavaScript Extension",
+        "JavaScript Xtreme",
+        "JavaScript Syntax"
+      ],
+      "correctAnswer": "JavaScript XML"
+    },
+    {
+      "question": "Which framework is primarily used for building mobile applications?",
+      "options": [
+        "React Native",
+        "Node.js",
+        "ASP.NET",
+        "Bootstrap"
+      ],
+      "correctAnswer": "React Native"
+    }
+  ]
+}

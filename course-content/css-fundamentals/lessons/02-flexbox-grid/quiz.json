@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Flexbox and Grid Quiz",
+    "description": "Test your knowledge on Flexbox and Grid layout techniques.",
+    "questions": [
+      {
+        "question": "What property is used to create a flex container?",
+        "options": [
+          "display: flex;",
+          "flex-direction: row;",
+          "align-items: center;",
+          "justify-content: space-between;"
+        ],
+        "correctAnswer": "display: flex;"
+      },
+      {
+        "question": "Which property controls the alignment of flex items on the main axis?",
+        "options": [
+          "align-items",
+          "flex-direction",
+          "justify-content",
+          "flex-wrap"
+        ],
+        "correctAnswer": "justify-content"
+      },
+      {
+        "question": "What is the default value of the flex-direction property?",
+        "options": [
+          "row",
+          "column",
+          "row-reverse",
+          "column-reverse"
+        ],
+        "correctAnswer": "row"
+      },
+      {
+        "question": "Which CSS property is used to create a grid container?",
+        "options": [
+          "display: grid;",
+          "grid-template-columns: auto;",
+          "grid-gap: 10px;",
+          "grid-area: header;"
+        ],
+        "correctAnswer": "display: grid;"
+      },
+      {
+        "question": "How do you specify the number of columns in a grid layout?",
+        "options": [
+          "grid-template-rows",
+          "grid-template-columns",
+          "grid-column-count",
+          "grid-area"
+        ],
+        "correctAnswer": "grid-template-columns"
+      }
+    ]
+  }
+}

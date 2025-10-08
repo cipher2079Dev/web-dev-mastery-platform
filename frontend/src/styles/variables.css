@@ -1,0 +1,21 @@
+:root {
+  --primary-color: #4CAF50; /* Main color for buttons and highlights */
+  --secondary-color: #f1f1f1; /* Light background color */
+  --text-color: #333; /* Main text color */
+  --heading-color: #222; /* Heading text color */
+  --link-color: #1E90FF; /* Link color */
+  --link-hover-color: #0056b3; /* Link hover color */
+  
+  --font-family: 'Arial', sans-serif; /* Default font family */
+  --font-size-base: 16px; /* Base font size */
+  --font-size-large: 1.5rem; /* Large font size for headings */
+  --font-size-small: 0.875rem; /* Small font size for captions */
+  
+  --spacing-small: 0.5rem; /* Small spacing */
+  --spacing-medium: 1rem; /* Medium spacing */
+  --spacing-large: 2rem; /* Large spacing */
+  
+  --border-radius: 8px; /* Standard border radius for buttons and cards */
+  
+  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Standard box shadow */
+}

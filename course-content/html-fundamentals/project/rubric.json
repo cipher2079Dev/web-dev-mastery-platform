@@ -1,0 +1,47 @@
+{
+  "rubric": {
+    "criteria": [
+      {
+        "id": "html-structure",
+        "description": "Proper use of HTML elements and structure.",
+        "points": 20,
+        "exemplary": "All HTML elements are used correctly and semantically.",
+        "proficient": "Most HTML elements are used correctly with minor errors.",
+        "needs_improvement": "HTML structure is present but contains several errors."
+      },
+      {
+        "id": "css-styling",
+        "description": "Effective use of CSS for styling the project.",
+        "points": 20,
+        "exemplary": "CSS is used effectively to enhance the visual appeal and usability.",
+        "proficient": "CSS is mostly effective with some areas needing improvement.",
+        "needs_improvement": "CSS is poorly applied, affecting the overall design."
+      },
+      {
+        "id": "accessibility",
+        "description": "Implementation of accessibility features.",
+        "points": 20,
+        "exemplary": "All accessibility features are implemented correctly.",
+        "proficient": "Most accessibility features are implemented with minor issues.",
+        "needs_improvement": "Accessibility features are lacking or poorly implemented."
+      },
+      {
+        "id": "responsiveness",
+        "description": "Responsive design that works on various devices.",
+        "points": 20,
+        "exemplary": "The design is fully responsive and adapts well to all screen sizes.",
+        "proficient": "The design is mostly responsive with some layout issues on certain devices.",
+        "needs_improvement": "The design is not responsive and does not adapt to different screen sizes."
+      },
+      {
+        "id": "project-completion",
+        "description": "Overall completion of the project requirements.",
+        "points": 20,
+        "exemplary": "All project requirements are met with high quality.",
+        "proficient": "Most project requirements are met with acceptable quality.",
+        "needs_improvement": "Many project requirements are not met."
+      }
+    ],
+    "total_points": 100
+  }
+}

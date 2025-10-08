@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Asynchronous APIs Quiz",
+    "description": "Test your knowledge on asynchronous APIs and how to work with them in JavaScript.",
+    "questions": [
+      {
+        "question": "What is the purpose of the Fetch API?",
+        "options": [
+          "To create new HTML elements",
+          "To make network requests to servers",
+          "To manipulate the DOM",
+          "To handle events"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "Which method is used to handle the response from a Fetch request?",
+        "options": [
+          "response.json()",
+          "response.text()",
+          "response.data()",
+          "response.handle()"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "What does the 'async' keyword do in a function declaration?",
+        "options": [
+          "Makes the function return a promise",
+          "Makes the function run synchronously",
+          "Makes the function execute immediately",
+          "Makes the function return an array"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "How do you handle errors in a Fetch request?",
+        "options": [
+          "Using try/catch blocks",
+          "Using .catch() method",
+          "Both A and B",
+          "You cannot handle errors in Fetch"
+        ],
+        "correctAnswer": 2
+      },
+      {
+        "question": "What is the purpose of the 'await' keyword?",
+        "options": [
+          "To pause the execution of an async function until a promise is resolved",
+          "To create a new promise",
+          "To handle errors in promises",
+          "To define a function as asynchronous"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  }
+}

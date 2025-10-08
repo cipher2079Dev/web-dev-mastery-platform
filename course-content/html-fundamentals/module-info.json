@@ -1,0 +1,60 @@
+{
+  "moduleTitle": "HTML Fundamentals",
+  "moduleDescription": "This module covers the essential concepts of HTML, including structure, semantic markup, forms, and accessibility. Students will learn how to create well-structured web pages using HTML elements and attributes.",
+  "learningObjectives": [
+    "Understand the basic structure of an HTML document.",
+    "Learn about different HTML elements and their purposes.",
+    "Implement semantic HTML for better accessibility and SEO.",
+    "Create forms and understand form elements.",
+    "Apply best practices for writing clean and maintainable HTML."
+  ],
+  "lessons": [
+    {
+      "lessonTitle": "HTML Basics",
+      "lessonDescription": "Introduction to HTML and its basic elements.",
+      "duration": "30 minutes",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "exercises/01-html-basics/exercises.md",
+        "quiz.json"
+      ]
+    },
+    {
+      "lessonTitle": "Semantic HTML",
+      "lessonDescription": "Understanding the importance of semantic HTML and how to use it.",
+      "duration": "45 minutes",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "exercises/02-semantic-html/exercises.md",
+        "quiz.json"
+      ]
+    },
+    {
+      "lessonTitle": "Forms and Accessibility",
+      "lessonDescription": "Creating forms and ensuring they are accessible.",
+      "duration": "60 minutes",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "exercises/03-forms-accessibility/exercises.md",
+        "quiz.json"
+      ]
+    }
+  ],
+  "project": {
+    "projectTitle": "Build a Personal Portfolio",
+    "projectDescription": "Students will create a personal portfolio website using the skills learned in this module.",
+    "requirements": [
+      "Use semantic HTML elements.",
+      "Include a contact form.",
+      "Ensure the website is accessible."
+    ],
+    "evaluationCriteria": [
+      "Proper use of HTML elements.",
+      "Accessibility features implemented.",
+      "Overall structure and organization of the HTML."
+    ]
+  }
+}

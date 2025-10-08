@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms Accessibility Solution</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Contact Us</h1>
+    </header>
+    <main>
+        <form action="#" method="post" aria-labelledby="contact-form">
+            <fieldset>
+                <legend id="contact-form">Get in Touch</legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required aria-required="true">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required aria-required="true">
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+
+                <button type="submit">Send Message</button>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 Web Dev Mastery Platform</p>
+    </footer>
+</body>
+</html>

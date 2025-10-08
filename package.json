@@ -1,0 +1,40 @@
+{
+  "name": "web-dev-mastery-platform",
+  "version": "1.0.0",
+  "description": "A comprehensive online course platform for learning web development with HTML, CSS, and JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest",
+    "build": "webpack --mode production",
+    "dev": "webpack serve --mode development"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/web-dev-mastery-platform.git"
+  },
+  "keywords": [
+    "web development",
+    "online course",
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "stripe": "^8.0.0"
+  },
+  "devDependencies": {
+    "jest": "^26.6.0",
+    "webpack": "^5.10.0",
+    "webpack-cli": "^4.2.0",
+    "babel-loader": "^8.1.0",
+    "css-loader": "^5.0.0",
+    "style-loader": "^2.0.0"
+  }
+}

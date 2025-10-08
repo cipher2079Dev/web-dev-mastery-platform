@@ -1,0 +1,32 @@
+/* 
+  This CSS file provides the solution for the Grid Challenge exercise. 
+  It demonstrates the use of CSS Grid to create a responsive layout with 
+  multiple items arranged in a grid format.
+*/
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.item {
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.item:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+  transition: background-color 0.3s, transform 0.3s;
+}

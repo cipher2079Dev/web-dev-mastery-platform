@@ -1,0 +1,55 @@
+{
+  "quizTitle": "CSS Basics Quiz",
+  "questions": [
+    {
+      "question": "What does CSS stand for?",
+      "options": [
+        "Cascading Style Sheets",
+        "Creative Style System",
+        "Computer Style Sheets",
+        "Colorful Style Sheets"
+      ],
+      "correctAnswer": "Cascading Style Sheets"
+    },
+    {
+      "question": "Which HTML tag is used to define an internal style sheet?",
+      "options": [
+        "<style>",
+        "<css>",
+        "<script>",
+        "<link>"
+      ],
+      "correctAnswer": "<style>"
+    },
+    {
+      "question": "Which property is used to change the background color?",
+      "options": [
+        "bgcolor",
+        "color",
+        "background-color",
+        "background"
+      ],
+      "correctAnswer": "background-color"
+    },
+    {
+      "question": "How do you select an element with id 'header' in CSS?",
+      "options": [
+        "#header",
+        ".header",
+        "header",
+        "*header"
+      ],
+      "correctAnswer": "#header"
+    },
+    {
+      "question": "Which CSS property controls the text size?",
+      "options": [
+        "font-size",
+        "text-size",
+        "text-style",
+        "font-style"
+      ],
+      "correctAnswer": "font-size"
+    }
+  ]
+}

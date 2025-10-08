@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Forms and Accessibility Quiz",
+    "description": "Test your knowledge on forms and accessibility best practices.",
+    "questions": [
+      {
+        "question": "What attribute is used to associate a label with a form control?",
+        "options": [
+          "for",
+          "label",
+          "control",
+          "id"
+        ],
+        "correctAnswer": "for"
+      },
+      {
+        "question": "Which of the following is a valid way to create a text input in HTML?",
+        "options": [
+          "<input type='text'>",
+          "<textinput>",
+          "<inputText>",
+          "<input type='textbox'>"
+        ],
+        "correctAnswer": "<input type='text'>"
+      },
+      {
+        "question": "What is the purpose of the 'tabindex' attribute?",
+        "options": [
+          "To define the order of focusable elements",
+          "To specify the default value of an input",
+          "To create a dropdown menu",
+          "To set the maximum length of an input"
+        ],
+        "correctAnswer": "To define the order of focusable elements"
+      },
+      {
+        "question": "How can you ensure that a form is accessible to screen readers?",
+        "options": [
+          "Use placeholder text",
+          "Add aria-label attributes",
+          "Use only visual cues",
+          "Avoid using labels"
+        ],
+        "correctAnswer": "Add aria-label attributes"
+      },
+      {
+        "question": "Which HTML element is used to create a dropdown list?",
+        "options": [
+          "<select>",
+          "<dropdown>",
+          "<list>",
+          "<input type='dropdown'>"
+        ],
+        "correctAnswer": "<select>"
+      }
+    ]
+  }
+}

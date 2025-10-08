@@ -1,0 +1,37 @@
+{
+  "rubric": {
+    "criteria": [
+      {
+        "id": "1",
+        "description": "HTML Structure",
+        "points": 20,
+        "details": "The project should have a well-structured HTML document with semantic elements."
+      },
+      {
+        "id": "2",
+        "description": "CSS Styling",
+        "points": 30,
+        "details": "The CSS should be organized, using classes effectively and implementing responsive design principles."
+      },
+      {
+        "id": "3",
+        "description": "JavaScript Functionality",
+        "points": 30,
+        "details": "JavaScript should be used to enhance interactivity, including DOM manipulation and event handling."
+      },
+      {
+        "id": "4",
+        "description": "Responsive Design",
+        "points": 10,
+        "details": "The layout should be responsive and functional on various screen sizes."
+      },
+      {
+        "id": "5",
+        "description": "Code Quality",
+        "points": 10,
+        "details": "Code should be clean, well-commented, and follow best practices."
+      }
+    ],
+    "totalPoints": 100
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "moduleTitle": "CSS Fundamentals",
+  "moduleDescription": "This module covers the essential concepts of CSS, including styling techniques, layout models, and responsive design principles. Students will learn how to effectively use CSS to enhance the visual presentation of web pages.",
+  "learningObjectives": [
+    "Understand the basics of CSS syntax and selectors.",
+    "Apply styles to HTML elements using various CSS properties.",
+    "Utilize Flexbox and Grid layout models for responsive design.",
+    "Implement media queries to create mobile-first designs.",
+    "Explore CSS transitions and animations for enhanced user experience."
+  ],
+  "lessons": [
+    {
+      "lessonTitle": "CSS Basics",
+      "lessonDescription": "Introduction to CSS syntax, selectors, and properties.",
+      "duration": "1 hour",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "quiz.json"
+      ]
+    },
+    {
+      "lessonTitle": "Flexbox and Grid",
+      "lessonDescription": "Learn how to create flexible layouts using Flexbox and Grid.",
+      "duration": "1.5 hours",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "quiz.json"
+      ]
+    },
+    {
+      "lessonTitle": "Responsive Design",
+      "lessonDescription": "Implementing responsive design techniques using media queries.",
+      "duration": "1 hour",
+      "resources": [
+        "lesson.md",
+        "video-script.md",
+        "quiz.json"
+      ]
+    }
+  ],
+  "project": {
+    "projectTitle": "CSS Styling Project",
+    "projectDescription": "Create a responsive web page using CSS techniques learned in this module.",
+    "requirements": [
+      "Use Flexbox for layout.",
+      "Implement media queries for responsiveness.",
+      "Include CSS transitions for interactive elements."
+    ],
+    "evaluationCriteria": [
+      "Adherence to project requirements.",
+      "Code quality and organization.",
+      "Visual appeal and responsiveness."
+    ]
+  }
+}

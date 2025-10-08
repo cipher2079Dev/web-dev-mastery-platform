@@ -1,0 +1,55 @@
+{
+  "quizTitle": "Performance Optimization Quiz",
+  "questions": [
+    {
+      "question": "What is the primary goal of performance optimization in web development?",
+      "options": [
+        "To make the website visually appealing",
+        "To reduce loading times and improve user experience",
+        "To increase the number of features on the website",
+        "To ensure compatibility with all browsers"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which of the following techniques can help improve website performance?",
+      "options": [
+        "Minifying CSS and JavaScript files",
+        "Using large, uncompressed images",
+        "Adding excessive animations",
+        "Using synchronous loading for scripts"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "question": "What is lazy loading?",
+      "options": [
+        "Loading all resources at once",
+        "Deferring the loading of non-essential resources until they are needed",
+        "Loading resources in a random order",
+        "Preloading all images before displaying the page"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "Which tool can be used to analyze website performance?",
+      "options": [
+        "Google Analytics",
+        "Lighthouse",
+        "Photoshop",
+        "Sublime Text"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "question": "What is the purpose of caching in web development?",
+      "options": [
+        "To store data temporarily for faster access",
+        "To permanently delete old files",
+        "To increase the size of the website",
+        "To ensure all users see the same content"
+      ],
+      "correctAnswer": 0
+    }
+  ]
+}

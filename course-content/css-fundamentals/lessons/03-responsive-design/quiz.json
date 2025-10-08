@@ -1,0 +1,58 @@
+{
+  "quiz": {
+    "title": "Responsive Design Quiz",
+    "description": "Test your knowledge on responsive design principles and techniques.",
+    "questions": [
+      {
+        "question": "What is the purpose of media queries in CSS?",
+        "options": [
+          "To apply styles based on the viewport size",
+          "To create animations",
+          "To style HTML elements",
+          "To optimize images"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which CSS property is used to control the layout of a flex container?",
+        "options": [
+          "display",
+          "flex-direction",
+          "align-items",
+          "justify-content"
+        ],
+        "correctAnswer": 1
+      },
+      {
+        "question": "What does the 'viewport' meta tag do?",
+        "options": [
+          "Sets the width of the page",
+          "Controls the zoom level",
+          "Defines the character set",
+          "Specifies the page title"
+        ],
+        "correctAnswer": 0
+      },
+      {
+        "question": "Which of the following is a benefit of using a mobile-first approach?",
+        "options": [
+          "Improved performance on mobile devices",
+          "Easier to maintain code",
+          "Better SEO",
+          "All of the above"
+        ],
+        "correctAnswer": 3
+      },
+      {
+        "question": "What is the purpose of the 'max-width' property in responsive design?",
+        "options": [
+          "To limit the width of an element",
+          "To set the height of an element",
+          "To center an element",
+          "To create a grid layout"
+        ],
+        "correctAnswer": 0
+      }
+    ]
+  }
+}

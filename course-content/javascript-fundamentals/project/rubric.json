@@ -1,0 +1,47 @@
+{
+  "rubric": {
+    "criteria": [
+      {
+        "id": "1",
+        "description": "Understanding of JavaScript Basics",
+        "points": 20,
+        "exemplary": "Demonstrates a thorough understanding of variables, data types, and functions.",
+        "proficient": "Shows a good understanding of variables, data types, and functions with minor errors.",
+        "needs_improvement": "Demonstrates limited understanding of variables, data types, and functions."
+      },
+      {
+        "id": "2",
+        "description": "DOM Manipulation Skills",
+        "points": 20,
+        "exemplary": "Effectively manipulates the DOM using JavaScript, creating dynamic and interactive elements.",
+        "proficient": "Manipulates the DOM with some effectiveness but may have minor issues.",
+        "needs_improvement": "Struggles with DOM manipulation and creates static elements."
+      },
+      {
+        "id": "3",
+        "description": "Asynchronous JavaScript Knowledge",
+        "points": 20,
+        "exemplary": "Demonstrates a strong understanding of asynchronous programming, including callbacks, promises, and async/await.",
+        "proficient": "Shows a good understanding of asynchronous programming with minor errors.",
+        "needs_improvement": "Demonstrates limited understanding of asynchronous programming concepts."
+      },
+      {
+        "id": "4",
+        "description": "Code Quality and Best Practices",
+        "points": 20,
+        "exemplary": "Code is clean, well-organized, and follows best practices for readability and maintainability.",
+        "proficient": "Code is mostly clean and organized but may have some readability issues.",
+        "needs_improvement": "Code lacks organization and does not follow best practices."
+      },
+      {
+        "id": "5",
+        "description": "Project Completion and Functionality",
+        "points": 20,
+        "exemplary": "Project is fully functional and meets all requirements outlined in the project brief.",
+        "proficient": "Project is mostly functional but may have minor issues or missing features.",
+        "needs_improvement": "Project is incomplete or does not function as intended."
+      }
+    ],
+    "total_points": 100
+  }
+}
